@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Meridian: GPS-Free Robot Localization within 6.5 ft | Cheat sheet</title>
+<style>body{font:17px/1.55 system-ui,sans-serif;max-width:760px;margin:0 auto;padding:28px 20px;background:#0a1420;color:#eaf2f8}
+h1{font-size:28px;margin:.2em 0}.k{color:#4fd1e8;font-weight:800;letter-spacing:.08em;font-size:13px}
+li{margin:.35em 0}dt{color:#f5a524;font-weight:700;margin-top:.6em}dd{margin:0 0 0 1em}
+.box{background:#12263a;border-radius:14px;padding:14px 18px;margin:18px 0}a{color:#4fd1e8}
+.src,.note{color:#7f93a8;font-size:14px}</style></head><body>
+<div class="k">Robotics &amp; Tech · CHEAT SHEET · 2026-12-11</div><h1>Meridian: GPS-Free Robot Localization within 6.5 ft</h1>
+<p>Meridian, a four-wheeled MIT robot, determines its position by matching a dot-and-line map generated from its camera view to a similar map derived from satellite imagery. Using cross-view geo-localization, it can locate itself to about 6.5 feet in cities, forests, and fields without any GPS signal.</p><div class="box"><b>Key points</b><ul><li>Converts aerial images into dot-and-line maps via machine-learning</li><li>Onboard cameras create matching ground-level dot-and-line maps</li><li>Aligns maps by comparing distances between corresponding dots and lines</li><li>Achieves ~6.5 ft (≈2 m) positional accuracy across varied terrain</li><li>Provides a GPS-independent navigation method called cross-view geo-localization</li><li>Enables operators to plan routes on the aerial map once the robot’s location is known</li></ul></div>
+<div class="box"><b>Terms</b><dl><dt>Cross-view geo-localization</dt><dd>A technique that matches ground‑level visual data with overhead satellite images to infer location</dd><dt>Dot-and-line map</dt><dd>A simplified representation where linear features (paths, fences) become lines and discrete objects (bus stops, sheds) become dots</dd></dl></div>
+<div class="box"><b>Try this</b><p>Take a photo of a nearby street, sketch a simple dot‑and‑line version of it, and imagine how a robot could align that sketch with a satellite view to find its position.</p></div><p class="src">Source: <a href="https://www.popsci.com/technology/robot-navigates-without-gps/">MIT robot navigates without GPS</a></p>
+<p class="note">Free, no sign-up. Written with AI help from the video's script; check the source for details.</p>
+</body></html>
