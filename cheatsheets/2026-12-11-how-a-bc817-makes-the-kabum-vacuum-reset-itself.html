@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>BC817‑Powered Reset for Kabum Smart 700 Vacuum | Cheat sheet</title>
+<style>body{font:17px/1.55 system-ui,sans-serif;max-width:760px;margin:0 auto;padding:28px 20px;background:#0a1420;color:#eaf2f8}
+h1{font-size:28px;margin:.2em 0}.k{color:#4fd1e8;font-weight:800;letter-spacing:.08em;font-size:13px}
+li{margin:.35em 0}dt{color:#f5a524;font-weight:700;margin-top:.6em}dd{margin:0 0 0 1em}
+.box{background:#12263a;border-radius:14px;padding:14px 18px;margin:18px 0}a{color:#4fd1e8}
+.src,.note{color:#7f93a8;font-size:14px}</style></head><body>
+<div class="k">Robotics &amp; Tech · CHEAT SHEET · 2026-12-11</div><h1>BC817‑Powered Reset for Kabum Smart 700 Vacuum</h1>
+<p>The Kabum Smart 700 robot loses Wi‑Fi after repeated dropouts and stays offline until manually power‑cycled. Gustavo Cereza’s watchdog circuit reads LED PWM with an ESP32‑C3 and uses a BC817 NPN transistor to electrically press the power button only when Wi‑Fi is down and the robot isn’t cleaning.</p><div class="box"><b>Key points</b><ul><li>ESP32‑C3 taps the MOSFET‑driven LED PWM to infer the vacuum’s operating mode</li><li>Firmware counts Wi‑Fi loss events and verifies the robot isn’t mid‑clean before resetting</li><li>A BC817 NPN transistor mimics a button press, closing the power‑switch circuit</li><li>The reset is triggered only after a defined number of Wi‑Fi failures, not on every dropout</li><li>Watchdog‑style resets are useful when physical access to a device is inconvenient</li></ul></div>
+<div class="box"><b>Terms</b><dl><dt>BC817</dt><dd>A small NPN transistor used to sink current and simulate a momentary button press</dd><dt>ESP32‑C3</dt><dd>A low‑power Wi‑Fi/BLE microcontroller that can sample PWM signals</dd><dt>PWM</dt><dd>Pulse‑Width Modulation; a method of encoding information in the duty cycle of a digital signal</dd><dt>MOSFET</dt><dd>A transistor that switches the LED power; its PWM drive is intercepted for status detection</dd><dt>watchdog timer</dt><dd>A circuit or software routine that forces a reset when a device becomes unresponsive</dd></dl></div>
+<div class="box"><b>Try this</b><p>Look at the vacuum’s LED blinking patterns, note their timing, and sketch a simple state diagram to see how each pattern maps to a mode.</p></div><p class="src">Source: <a href="https://hackaday.com/2026/12/08/snooping-led-states-to-keep-a-wayward-robot-on-task/">Snooping LED States to Keep a Wayward Robot on Task</a></p>
+<p class="note">Free, no sign-up. Written with AI help from the video's script; check the source for details.</p>
+</body></html>
