@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Robotics Sensors 101: Encoders, IMU, Camera, Lidar | Cheat sheet</title>
+<style>body{font:17px/1.55 system-ui,sans-serif;max-width:760px;margin:0 auto;padding:28px 20px;background:#0a1420;color:#eaf2f8}
+h1{font-size:28px;margin:.2em 0}.k{color:#4fd1e8;font-weight:800;letter-spacing:.08em;font-size:13px}
+li{margin:.35em 0}dt{color:#f5a524;font-weight:700;margin-top:.6em}dd{margin:0 0 0 1em}
+.box{background:#12263a;border-radius:14px;padding:14px 18px;margin:18px 0}a{color:#4fd1e8}
+.src,.note{color:#7f93a8;font-size:14px}</style></head><body>
+<div class="k">Robotics &amp; Tech · CHEAT SHEET · 2026-12-13</div><h1>Robotics Sensors 101: Encoders, IMU, Camera, Lidar</h1>
+<p>Robots have no innate senses, so they rely on sensors to perceive the world. The four core sensors—encoders, inertial measurement units, digital cameras, and lidar—convert rotation, tilt, light, and distance into electrical signals that can be processed and combined through sensor fusion.</p><div class="box"><b>Key points</b><ul><li>Encoders turn wheel rotation into pulse counts (e.g., 360 pulses per revolution)</li><li>IMUs use moving weights on springs to measure acceleration and angular rate via capacitance changes</li><li>Digital cameras map light onto millions of pixels, producing color and brightness data</li><li>Lidar emits laser pulses and calculates distance from the round‑trip travel time</li><li>Sensor fusion merges data from multiple sensors to improve robot awareness</li></ul></div>
+<div class="box"><b>Terms</b><dl><dt>Encoder</dt><dd>An optical sensor that counts axle or wheel rotations by generating electrical pulses as a patterned wheel blocks light</dd><dt>IMU</dt><dd>An inertial measurement unit that detects tilt and acceleration by sensing shifts in microscopic weights on springs, changing capacitance</dd><dt>Lidar</dt><dd>A distance sensor that fires rapid laser pulses and measures the time they take to return, converting travel time into range</dd><dt>Sensor Fusion</dt><dd>The process of combining data from several sensors to obtain a more accurate or reliable estimate of the robot’s state</dd></dl></div>
+<div class="box"><b>Try this</b><p>Count how many times a bike wheel’s spokes pass a fixed point while riding a known distance, mimicking how an encoder measures rotations.</p></div>
+<p class="note">Free, no sign-up. Written with AI help from the video's script; check the source for details.</p>
+</body></html>
