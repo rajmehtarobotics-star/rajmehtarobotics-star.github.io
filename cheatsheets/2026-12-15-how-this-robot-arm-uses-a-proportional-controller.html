@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Proportional Controller Basics for Robot Arms | Cheat sheet</title>
+<style>body{font:17px/1.55 system-ui,sans-serif;max-width:760px;margin:0 auto;padding:28px 20px;background:#0a1420;color:#eaf2f8}
+h1{font-size:28px;margin:.2em 0}.k{color:#4fd1e8;font-weight:800;letter-spacing:.08em;font-size:13px}
+li{margin:.35em 0}dt{color:#f5a524;font-weight:700;margin-top:.6em}dd{margin:0 0 0 1em}
+.box{background:#12263a;border-radius:14px;padding:14px 18px;margin:18px 0}a{color:#4fd1e8}
+.src,.note{color:#7f93a8;font-size:14px}</style></head><body>
+<div class="k">Robotics &amp; Tech · CHEAT SHEET · 2026-12-15</div><h1>Proportional Controller Basics for Robot Arms</h1>
+<p>A proportional controller outputs a command that is proportional to the position error, using a gain factor. Each cycle reduces the error, letting the arm (or a self‑driving car) smoothly reach its target.</p><div class="box"><b>Key points</b><ul><li>Error = target – current position</li><li>Command = gain × error</li><li>Gain of 0.5 turns 20 cm error into 10 cm move</li><li>Error halves each cycle, motion smooths</li><li>Same principle used in self‑driving car lane keeping</li></ul></div>
+<div class="box"><b>Terms</b><dl><dt>Proportional controller</dt><dd>A decision rule that makes output size directly proportional to the error</dd><dt>Gain</dt><dd>A multiplier that sets how aggressively the controller reacts to error</dd></dl></div>
+<div class="box"><b>Try this</b><p>Think of a toy car: each time it’s 10 cm from a mark, move it half the remaining distance and watch it converge.</p></div><p class="src">Source: <a href="https://youtu.be/zEwiu-fm9zk">What is a robot? Sense, think, act explained simply</a></p>
+<p class="note">Free, no sign-up. Written with AI help from the video's script; check the source for details.</p>
+</body></html>
