@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Sense‑Think‑Act Loop for Microchip Picking | Cheat sheet</title>
+<style>body{font:17px/1.55 system-ui,sans-serif;max-width:760px;margin:0 auto;padding:28px 20px;background:#0a1420;color:#eaf2f8}
+h1{font-size:28px;margin:.2em 0}.k{color:#4fd1e8;font-weight:800;letter-spacing:.08em;font-size:13px}
+li{margin:.35em 0}dt{color:#f5a524;font-weight:700;margin-top:.6em}dd{margin:0 0 0 1em}
+.box{background:#12263a;border-radius:14px;padding:14px 18px;margin:18px 0}a{color:#4fd1e8}
+.src,.note{color:#7f93a8;font-size:14px}</style></head><body>
+<div class="k">Robotics &amp; Tech · CHEAT SHEET · 2026-12-15</div><h1>Sense‑Think‑Act Loop for Microchip Picking</h1>
+<p>A heavy robotic arm uses an overhead camera to locate a tiny silicon chip on a fast conveyor, then computes a precise trajectory and uses servo‑driven fingers to grab it. Ignoring sensor‑to‑actuation delay or trusting only one sensor can cause the robot to miss or drop the part.</p><div class="box"><b>Key points</b><ul><li>Overhead camera senses chip position on moving belt</li><li>Central computer calculates interception trajectory</li><li>Electric servo motors move metal fingers with microscopic precision</li><li>Delay between sensing and acting can shift the target</li><li>Relying on a single sensor risks catastrophic failure</li><li>Robust designs cross‑check multiple sensor inputs</li></ul></div>
+<div class="box"><b>Terms</b><dl><dt>Sense</dt><dd>Collect raw data from the environment, e.g., camera image of the chip</dd><dt>Think</dt><dd>Compute a logical response, such as the trajectory needed to intercept</dd><dt>Act</dt><dd>Execute movement, here via servo motors that close the fingers</dd><dt>Servo motor</dt><dd>Electric actuator that provides precise, controllable motion</dd><dt>Machine learning</dt><dd>Training a neural network in simulation to map sensor inputs directly to motor actions</dd></dl></div>
+<div class="box"><b>Try this</b><p>Pause a robot‑arm video at the moment the camera view appears and estimate how far the chip travels before the arm starts moving.</p></div><p class="src">Source: <a href="https://youtu.be/zEwiu-fm9zk">What is a robot? Sense, think, act explained simply</a></p>
+<p class="note">Free, no sign-up. Written with AI help from the video's script; check the source for details.</p>
+</body></html>
