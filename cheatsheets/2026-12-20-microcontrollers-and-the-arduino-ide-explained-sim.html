@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Microcontroller &amp; Arduino IDE Basics for Robots | Cheat sheet</title>
+<style>body{font:17px/1.55 system-ui,sans-serif;max-width:760px;margin:0 auto;padding:28px 20px;background:#0a1420;color:#eaf2f8}
+h1{font-size:28px;margin:.2em 0}.k{color:#4fd1e8;font-weight:800;letter-spacing:.08em;font-size:13px}
+li{margin:.35em 0}dt{color:#f5a524;font-weight:700;margin-top:.6em}dd{margin:0 0 0 1em}
+.box{background:#12263a;border-radius:14px;padding:14px 18px;margin:18px 0}a{color:#4fd1e8}
+.src,.note{color:#7f93a8;font-size:14px}</style></head><body>
+<div class="k">Robotics &amp; Tech · CHEAT SHEET · 2026-12-20</div><h1>Microcontroller &amp; Arduino IDE Basics for Robots</h1>
+<p>A microcontroller acts as the programmable brain that reads sensors and drives actuators, while the Arduino IDE lets you write, check, compile, and upload the code that runs on it. Together they replace tangled wiring with a single, fast decision‑making core that can be tested and iterated during robot development.</p><div class="box"><b>Key points</b><ul><li>Microcontroller reads many inputs and controls many outputs in milliseconds</li><li>Arduino IDE checks syntax, compiles to binary, and uploads via USB</li><li>The development flow is: write code → check → compile → upload → run</li><li>Microcontroller sits between sensors (e.g., lidar, IMU) and actuators (motors, servos)</li><li>Without a microcontroller each sensor would need separate switches and relays</li></ul></div>
+<div class="box"><b>Terms</b><dl><dt>Microcontroller</dt><dd>A tiny computer on a board that reads sensor data, performs calculations, and commands actuators</dd><dt>Arduino IDE</dt><dd>Software environment that lets you write, verify, compile, and upload sketches to a microcontroller</dd><dt>Compile</dt><dd>Transforming human‑readable code into binary numbers the microcontroller can execute</dd><dt>Upload</dt><dd>Sending the compiled binary over a USB serial link to the board’s flash memory</dd></dl></div>
+<div class="box"><b>Try this</b><p>Think about a simple Arduino sketch that reads a distance sensor and sets motor power to zero when the reading is less than 20 cm, then imagine how the IDE would catch a missing bracket before you upload it.</p></div>
+<p class="note">Free, no sign-up. Written with AI help from the video's script; check the source for details.</p>
+</body></html>
