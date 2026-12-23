@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Robot Brain: Pulse Counting &amp; Arduino Workflow | Cheat sheet</title>
+<style>body{font:17px/1.55 system-ui,sans-serif;max-width:760px;margin:0 auto;padding:28px 20px;background:#0a1420;color:#eaf2f8}
+h1{font-size:28px;margin:.2em 0}.k{color:#4fd1e8;font-weight:800;letter-spacing:.08em;font-size:13px}
+li{margin:.35em 0}dt{color:#f5a524;font-weight:700;margin-top:.6em}dd{margin:0 0 0 1em}
+.box{background:#12263a;border-radius:14px;padding:14px 18px;margin:18px 0}a{color:#4fd1e8}
+.src,.note{color:#7f93a8;font-size:14px}</style></head><body>
+<div class="k">Robotics &amp; Tech · CHEAT SHEET · 2026-12-24</div><h1>Robot Brain: Pulse Counting &amp; Arduino Workflow</h1>
+<p>When the lidar detects an obstacle closer than twenty centimeters, the robot’s microcontroller counts crystal pulses until a target match and then stops the wheels. The Arduino IDE lets you write, check, compile, and upload this logic as binary to the microcontroller’s flash memory, where it runs continuously.</p><div class="box"><b>Key points</b><ul><li>Lidar &lt;20 cm triggers wheel stop</li><li>Microcontroller counts crystal pulses</li><li>Arduino IDE checks syntax before compiling</li><li>Compiler turns code into binary</li><li>USB upload stores program in flash memory</li><li>Microcontroller runs loop reading sensor and controlling output</li></ul></div>
+<div class="box"><b>Terms</b><dl><dt>Microcontroller</dt><dd>A tiny computer on the robot that counts pulses, compares values, and controls hardware</dd><dt>Arduino IDE</dt><dd>Software that holds the program, checks syntax, compiles to binary, and uploads to the board</dd><dt>Compiler</dt><dd>Tool that translates human‑readable code into a series of ones and zeros the microcontroller can execute</dd><dt>Flash memory</dt><dd>Non‑volatile storage on the microcontroller where the compiled binary is kept</dd></dl></div>
+<div class="box"><b>Try this</b><p>Visualize a kitchen timer: set a short time, count the ticks, and imagine the timer stopping a motor when the count reaches the set value.</p></div><p class="src">Source: <a href="https://youtu.be/-BEXXP186zI">Microcontrollers and the Arduino IDE Explained Simply</a></p>
+<p class="note">Free, no sign-up. Written with AI help from the video's script; check the source for details.</p>
+</body></html>
