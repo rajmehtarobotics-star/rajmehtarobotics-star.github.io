@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Microcontroller LED Safety Checklist | Cheat sheet</title>
+<style>body{font:17px/1.55 system-ui,sans-serif;max-width:760px;margin:0 auto;padding:28px 20px;background:#0a1420;color:#eaf2f8}
+h1{font-size:28px;margin:.2em 0}.k{color:#4fd1e8;font-weight:800;letter-spacing:.08em;font-size:13px}
+li{margin:.35em 0}dt{color:#f5a524;font-weight:700;margin-top:.6em}dd{margin:0 0 0 1em}
+.box{background:#12263a;border-radius:14px;padding:14px 18px;margin:18px 0}a{color:#4fd1e8}
+.src,.note{color:#7f93a8;font-size:14px}</style></head><body>
+<div class="k">Robotics &amp; Tech · CHEAT SHEET · 2026-12-25</div><h1>Microcontroller LED Safety Checklist</h1>
+<p>A 5 V USB‑powered board drives an LED through a 200 Ω resistor, producing 25 mA and 125 mW of heat in the resistor. Verify the LED’s safe current (≈2.5 mA) and that the pin and resistor ratings exceed these values.</p><div class="box"><b>Key points</b><ul><li>Board supplies 5 V from USB</li><li>200 Ω series resistor limits current</li><li>Calculated current = 5 V/200 Ω = 25 mA</li><li>LED safe rating ≈2.5 mA (well below max)</li><li>Resistor dissipates 125 mW → use higher‑rated part</li><li>Microcontroller pin can source far more than 2.5 mA</li></ul></div>
+<div class="box"><b>Terms</b><dl><dt>Ohm&#x27;s Law</dt><dd>V = I × R, relates voltage, current, resistance</dd><dt>Power Dissipation</dt><dd>P = V × I, heat generated in a component</dd><dt>Resistor Rating</dt><dd>Maximum power a resistor can safely handle</dd><dt>Pin Current Limit</dt><dd>Maximum current a microcontroller I/O pin can supply</dd></dl></div>
+<div class="box"><b>Try this</b><p>Calculate the resistor value needed to limit the LED to 2.5 mA (R = V/I) and compare it to 200 Ω.</p></div><p class="src">Source: <a href="https://youtu.be/-BEXXP186zI">Microcontrollers and the Arduino IDE Explained Simply</a></p>
+<p class="note">Free, no sign-up. Written with AI help from the video's script; check the source for details.</p>
+</body></html>
