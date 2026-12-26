@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Why Arduino Pins Can’t Directly Power Motors (20 mA Limit) | Cheat sheet</title>
+<style>body{font:17px/1.55 system-ui,sans-serif;max-width:760px;margin:0 auto;padding:28px 20px;background:#0a1420;color:#eaf2f8}
+h1{font-size:28px;margin:.2em 0}.k{color:#4fd1e8;font-weight:800;letter-spacing:.08em;font-size:13px}
+li{margin:.35em 0}dt{color:#f5a524;font-weight:700;margin-top:.6em}dd{margin:0 0 0 1em}
+.box{background:#12263a;border-radius:14px;padding:14px 18px;margin:18px 0}a{color:#4fd1e8}
+.src,.note{color:#7f93a8;font-size:14px}</style></head><body>
+<div class="k">Robotics &amp; Tech · CHEAT SHEET · 2026-12-26</div><h1>Why Arduino Pins Can’t Directly Power Motors (20 mA Limit)</h1>
+<p>An Arduino pin can only source about twenty milliamps, far too little for a motor that may draw hundreds of milliamps or amperes. Builders therefore use a separate battery and a motor‑driver circuit, with a common ground, to safely control the motor.</p><div class="box"><b>Key points</b><ul><li>Arduino pins supply ~20 mA max</li><li>Motors under load need hundreds of mA to several A</li><li>Use a separate battery and motor driver controlled by the pin</li><li>Tie the motor supply ground to the Arduino ground</li><li>Infinite loops without delay starve background tasks and stop sensor response</li></ul></div>
+<div class="box"><b>Terms</b><dl><dt>Arduino pin</dt><dd>Digital output capable of ~20 mA current</dd><dt>Motor driver</dt><dd>Circuit that switches high motor current using low‑current control signals</dd><dt>Common ground</dt><dd>Shared ground connection between Arduino and motor power supply</dd><dt>Infinite loop</dt><dd>Code that repeats without pause, preventing other tasks from running</dd></dl></div>
+<div class="box"><b>Try this</b><p>Use a multimeter to measure the current drawn by an LED connected to an Arduino pin and verify it stays below 20 mA.</p></div><p class="src">Source: <a href="https://youtu.be/-BEXXP186zI">Microcontrollers and the Arduino IDE Explained Simply</a></p>
+<p class="note">Free, no sign-up. Written with AI help from the video's script; check the source for details.</p>
+</body></html>
