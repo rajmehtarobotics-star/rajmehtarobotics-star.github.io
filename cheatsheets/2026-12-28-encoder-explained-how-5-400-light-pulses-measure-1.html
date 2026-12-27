@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Encoder Basics: 5,400 Pulses = 15 m Travel | Cheat sheet</title>
+<style>body{font:17px/1.55 system-ui,sans-serif;max-width:760px;margin:0 auto;padding:28px 20px;background:#0a1420;color:#eaf2f8}
+h1{font-size:28px;margin:.2em 0}.k{color:#4fd1e8;font-weight:800;letter-spacing:.08em;font-size:13px}
+li{margin:.35em 0}dt{color:#f5a524;font-weight:700;margin-top:.6em}dd{margin:0 0 0 1em}
+.box{background:#12263a;border-radius:14px;padding:14px 18px;margin:18px 0}a{color:#4fd1e8}
+.src,.note{color:#7f93a8;font-size:14px}</style></head><body>
+<div class="k">Robotics &amp; Tech · CHEAT SHEET · 2026-12-28</div><h1>Encoder Basics: 5,400 Pulses = 15 m Travel</h1>
+<p>The robot uses an optical encoder that turns wheel rotation into 5,400 light pulses, letting it travel exactly fifteen metres. Each pulse represents one degree, so fifteen rotations of a 1 m‑circumference wheel equal fifteen metres.</p><div class="box"><b>Key points</b><ul><li>Encoder uses a transparent wheel with dark lines between a light source and sensor</li><li>360 pulses equal one full motor shaft rotation (1° per pulse)</li><li>5,400 pulses equal fifteen complete rotations</li><li>A 1 m wheel circumference makes fifteen rotations equal fifteen metres traveled</li><li>The sensor converts light interruptions into a square‑wave pulse train</li><li>Distance is calculated by dividing pulses by pulses‑per‑rev then multiplying by wheel circumference</li></ul></div>
+<div class="box"><b>Terms</b><dl><dt>Encoder</dt><dd>A sensor that translates physical rotation into electrical light‑pulse signals</dd><dt>Pulse</dt><dd>A single on/off change in the light sensor output representing a fraction of a rotation</dd><dt>Wheel circumference</dt><dd>The linear distance covered by one full turn of the wheel, here one metre</dd></dl></div>
+<div class="box"><b>Try this</b><p>Create a simple DIY encoder by drawing alternating black and white segments on a paper disc, shine a flashlight through it, and count the flashes with a phone’s light sensor app.</p></div><p class="src">Source: <a href="https://youtu.be/Nm25ActOQwM">How Robots See and Feel: Sensors 101 Explained</a></p>
+<p class="note">Free, no sign-up. Written with AI help from the video's script; check the source for details.</p>
+</body></html>
