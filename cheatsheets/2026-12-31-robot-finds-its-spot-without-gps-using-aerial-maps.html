@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Meridian: GPS‑Free Robot Localization via Aerial Maps | Cheat sheet</title>
+<style>body{font:17px/1.55 system-ui,sans-serif;max-width:760px;margin:0 auto;padding:28px 20px;background:#0a1420;color:#eaf2f8}
+h1{font-size:28px;margin:.2em 0}.k{color:#4fd1e8;font-weight:800;letter-spacing:.08em;font-size:13px}
+li{margin:.35em 0}dt{color:#f5a524;font-weight:700;margin-top:.6em}dd{margin:0 0 0 1em}
+.box{background:#12263a;border-radius:14px;padding:14px 18px;margin:18px 0}a{color:#4fd1e8}
+.src,.note{color:#7f93a8;font-size:14px}</style></head><body>
+<div class="k">Robotics &amp; Tech · CHEAT SHEET · 2026-12-31</div><h1>Meridian: GPS‑Free Robot Localization via Aerial Maps</h1>
+<p>MIT’s Meridian lets a robot determine its exact location without GPS by matching ground‑level camera data to an overhead aerial map. It converts both views into points and lines, enabling localization even in unstructured forests without prior training.</p><div class="box"><b>Key points</b><ul><li>Works without any GPS or GNSS signal</li><li>Aerial images are reduced to points (e.g., trees) and lines (e.g., trails)</li><li>Robot captures color and depth to build a 3‑D snapshot that is flattened to points and lines</li><li>Matches spatial arrangements of these features to the aerial map</li><li>No prior training or initial pose estimate is required, even in forests</li><li>Avoids drift problems of visual odometry and inertial navigation</li></ul></div>
+<div class="box"><b>Terms</b><dl><dt>Cross‑view geolocalization</dt><dd>Matching ground‑level observations to overhead imagery to infer position</dd><dt>Visual odometry</dt><dd>Estimating motion by tracking changes between successive camera images</dd><dt>Inertial navigation</dt><dd>Estimating position using accelerometer and gyroscope data, prone to drift</dd></dl></div>
+<div class="box"><b>Try this</b><p>Print a simple map of your backyard, step outside, and see if you can locate two distinct objects (like a tree and a bench) that correspond to points on the map to guess your exact spot.</p></div><p class="src">Source: <a href="https://newatlas.com/robotics/meridian-gps-free-navigation-system-robots/">Robots can now pinpoint their location without GPS – just by looking around</a></p>
+<p class="note">Free, no sign-up. Written with AI help from the video's script; check the source for details.</p>
+</body></html>
