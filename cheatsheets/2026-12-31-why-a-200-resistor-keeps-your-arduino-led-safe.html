@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>200 Ω Resistor Keeps Arduino LED Safe | Cheat sheet</title>
+<style>body{font:17px/1.55 system-ui,sans-serif;max-width:760px;margin:0 auto;padding:28px 20px;background:#0a1420;color:#eaf2f8}
+h1{font-size:28px;margin:.2em 0}.k{color:#4fd1e8;font-weight:800;letter-spacing:.08em;font-size:13px}
+li{margin:.35em 0}dt{color:#f5a524;font-weight:700;margin-top:.6em}dd{margin:0 0 0 1em}
+.box{background:#12263a;border-radius:14px;padding:14px 18px;margin:18px 0}a{color:#4fd1e8}
+.src,.note{color:#7f93a8;font-size:14px}</style></head><body>
+<div class="k">Robotics &amp; Tech · CHEAT SHEET · 2026-12-31</div><h1>200 Ω Resistor Keeps Arduino LED Safe</h1>
+<p>The Arduino outputs 5 V while a red LED needs about 2 V, so a 200 Ω resistor drops the remaining 3 V and limits the current to 15 mA. This current is under the 20 mA rating of both the LED and the Arduino pin, and the resistor safely dissipates 45 mW.</p><div class="box"><b>Key points</b><ul><li>Arduino pin supplies 5 V</li><li>Red LED forward voltage ≈2 V</li><li>200 Ω resistor drops 3 V → 15 mA</li><li>15 mA is below LED and pin 20 mA limit</li><li>Resistor dissipates 45 mW, safe for ¼ W rating</li><li>Without resistor current could exceed limits and cause damage</li></ul></div>
+<div class="box"><b>Terms</b><dl><dt>Forward voltage</dt><dd>The voltage a diode or LED needs to conduct, about 2 V for a typical red LED</dd><dt>Current‑limiting resistor</dt><dd>A resistor placed in series to set and restrict the current flowing through a component</dd></dl></div>
+<div class="box"><b>Try this</b><p>Replace the 200 Ω resistor with a 330 Ω resistor and watch the LED dim, showing the lower current.</p></div><p class="src">Source: <a href="https://youtu.be/-BEXXP186zI">Microcontrollers and the Arduino IDE Explained Simply</a></p>
+<p class="note">Free, no sign-up. Written with AI help from the video's script; check the source for details.</p>
+</body></html>
